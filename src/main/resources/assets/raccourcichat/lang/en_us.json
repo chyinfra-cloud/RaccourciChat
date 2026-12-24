@@ -1,0 +1,18 @@
+{
+  "key.category.raccourcichat.messages": "Quick messages",
+  "key.raccourcichat.edit": "Edit messages",
+  "raccourcichat.title": "Quick messages",
+  "raccourcichat.save": "Save",
+  "raccourcichat.info": "Leave a field empty to disable its shortcut.",
+  "raccourcichat.off": "Disabled",
+  "raccourcichat.empty": "Empty or invalid message.",
+  "raccourcichat.blocked": "Chat is disabled.",
+  "raccourcichat.invalid": "Plain text only. Commands are disabled.",
+  "raccourcichat.error": "Could not save the file.",
+  "key.raccourcichat.1": "Send message 1",
+  "key.raccourcichat.2": "Send message 2",
+  "key.raccourcichat.3": "Send message 3",
+  "key.raccourcichat.4": "Send message 4",
+  "key.raccourcichat.5": "Send message 5",
+  "key.raccourcichat.6": "Send message 6"
+}

@@ -1,0 +1,18 @@
+{
+  "key.category.raccourcichat.messages": "Messages rapides",
+  "key.raccourcichat.edit": "Modifier les messages",
+  "raccourcichat.title": "Messages rapides",
+  "raccourcichat.save": "Enregistrer",
+  "raccourcichat.info": "Une ligne vide désactive le raccourci.",
+  "raccourcichat.off": "Désactivé",
+  "raccourcichat.empty": "Message vide ou invalide.",
+  "raccourcichat.blocked": "Le chat est désactivé.",
+  "raccourcichat.invalid": "Texte simple uniquement, sans commande.",
+  "raccourcichat.error": "Échec de l’enregistrement du fichier.",
+  "key.raccourcichat.1": "Envoyer le message 1",
+  "key.raccourcichat.2": "Envoyer le message 2",
+  "key.raccourcichat.3": "Envoyer le message 3",
+  "key.raccourcichat.4": "Envoyer le message 4",
+  "key.raccourcichat.5": "Envoyer le message 5",
+  "key.raccourcichat.6": "Envoyer le message 6"
+}
